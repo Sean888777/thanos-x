@@ -1,5 +1,5 @@
 {
- "last_session": "2026-11-27",
+ "last_session": "2026-11-30",
  "candidates": [
   {
    "ticker": "CCL",
@@ -1407,25 +1407,33 @@
    "blocked": false,
    "selected": true,
    "rank": 2
+  },
+  {
+   "ticker": "SMMT",
+   "e_date": "2026-11-30",
+   "gap_pct": 61.05,
+   "vol_mult": 8.99,
+   "close_pos": 0.96,
+   "hold_pct": 92.0,
+   "e_open": 17.12,
+   "e_high": 20.6,
+   "e_low": 16.3,
+   "e_close": 20.41,
+   "atr14": 1.751,
+   "range_pct": 21.07,
+   "template": "A",
+   "signal_date": "2026-11-30",
+   "side": "long",
+   "limit": 22.161,
+   "stop_ref": 16.3,
+   "risk_ref": 5.861,
+   "t1_ref": 33.883,
+   "stop_dist_pct": 26.45,
+   "excluded": "X3 停損距離超過 12%"
   }
  ],
  "short_watch": [],
  "events": [
-  {
-   "ticker": "PAG",
-   "e_date": "2026-10-15",
-   "gap_pct": 8.32,
-   "vol_mult": 6.91,
-   "close_pos": 0.89,
-   "hold_pct": 8.84,
-   "e_open": 211.0,
-   "e_high": 212.19,
-   "e_low": 210.51,
-   "e_close": 212.0,
-   "atr14": 4.9536,
-   "range_pct": 0.79,
-   "x1": true
-  },
   {
    "ticker": "CLF",
    "e_date": "2026-10-19",
@@ -1558,7 +1566,8 @@
    "e_low": 139.33,
    "e_close": 150.26,
    "atr14": 6.1471,
-   "range_pct": 8.31
+   "range_pct": 8.31,
+   "b_state": "expired"
   },
   {
    "ticker": "FCN",
@@ -1572,7 +1581,8 @@
    "e_low": 169.23,
    "e_close": 181.24,
    "atr14": 6.0614,
-   "range_pct": 7.1
+   "range_pct": 7.1,
+   "b_state": "expired"
   },
   {
    "ticker": "GKOS",
@@ -1796,6 +1806,20 @@
    "e_close": 51.9,
    "atr14": 1.3121,
    "range_pct": 3.2
+  },
+  {
+   "ticker": "SMMT",
+   "e_date": "2026-11-30",
+   "gap_pct": 61.05,
+   "vol_mult": 8.99,
+   "close_pos": 0.96,
+   "hold_pct": 92.0,
+   "e_open": 17.12,
+   "e_high": 20.6,
+   "e_low": 16.3,
+   "e_close": 20.41,
+   "atr14": 1.751,
+   "range_pct": 21.07
   }
  ]
 }
