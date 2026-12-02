@@ -1,5 +1,5 @@
 {
- "last_session": "2026-11-30",
+ "last_session": "2026-12-02",
  "candidates": [
   {
    "ticker": "CCL",
@@ -1432,7 +1432,23 @@
    "excluded": "X3 停損距離超過 12%"
   }
  ],
- "short_watch": [],
+ "short_watch": [
+  {
+   "ticker": "MDB",
+   "e_date": "2026-12-02",
+   "gap_pct": -12.08,
+   "vol_mult": 3.25,
+   "close_pos": 0.08,
+   "hold_pct": -17.28,
+   "e_open": 295.41,
+   "e_high": 304.0,
+   "e_low": 275.76,
+   "e_close": 277.945,
+   "atr14": 22.2557,
+   "range_pct": 10.16,
+   "side": "short_watch"
+  }
+ ],
  "events": [
   {
    "ticker": "CLF",
