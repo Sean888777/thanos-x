@@ -8270,5 +8270,13 @@
   "expiry": "2026-12-18",
   "spot": 92.5,
   "implied_move_pct": 7.13
+ },
+ "TOL|2026-12-07": {
+  "ticker": "TOL",
+  "earnings_date": "2026-12-07",
+  "captured": "2026-12-03",
+  "expiry": "2026-12-18",
+  "spot": 143.96,
+  "implied_move_pct": 7.61
  }
 }
