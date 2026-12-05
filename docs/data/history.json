@@ -1,5 +1,5 @@
 {
- "last_session": "2026-12-03",
+ "last_session": "2026-12-04",
  "candidates": [
   {
    "ticker": "CCL",
@@ -1526,69 +1526,8 @@
    "surprise_ratio": 0.54
   }
  ],
- "short_watch": [
-  {
-   "ticker": "VSXY",
-   "e_date": "2026-12-03",
-   "gap_pct": -18.76,
-   "vol_mult": 8.37,
-   "close_pos": 0.05,
-   "hold_pct": -28.32,
-   "e_open": 78.505,
-   "e_high": 81.0,
-   "e_low": 68.6,
-   "e_close": 69.26,
-   "atr14": 7.8406,
-   "range_pct": 17.9,
-   "side": "short_watch"
-  },
-  {
-   "ticker": "DXCM",
-   "e_date": "2026-12-03",
-   "gap_pct": -14.17,
-   "vol_mult": 4.52,
-   "close_pos": 0.25,
-   "hold_pct": -15.92,
-   "e_open": 73.03,
-   "e_high": 73.9941,
-   "e_low": 70.725,
-   "e_close": 71.54,
-   "atr14": 3.6275,
-   "range_pct": 4.57,
-   "side": "short_watch"
-  },
-  {
-   "ticker": "MSTR",
-   "e_date": "2026-12-03",
-   "gap_pct": -12.9,
-   "vol_mult": 4.06,
-   "close_pos": 0.27,
-   "hold_pct": -15.49,
-   "e_open": 73.14,
-   "e_high": 75.4,
-   "e_low": 69.32,
-   "e_close": 70.96,
-   "atr14": 8.2879,
-   "range_pct": 8.57,
-   "side": "short_watch"
-  }
- ],
+ "short_watch": [],
  "events": [
-  {
-   "ticker": "CLF",
-   "e_date": "2026-10-19",
-   "gap_pct": 17.16,
-   "vol_mult": 4.88,
-   "close_pos": 0.71,
-   "hold_pct": 16.34,
-   "e_open": 14.2,
-   "e_high": 14.58,
-   "e_low": 12.94,
-   "e_close": 14.1,
-   "atr14": 0.8121,
-   "range_pct": 11.63,
-   "b_state": "triggered"
-  },
   {
    "ticker": "BRZE",
    "e_date": "2026-10-20",
