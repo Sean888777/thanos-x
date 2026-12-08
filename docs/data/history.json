@@ -1,5 +1,5 @@
 {
- "last_session": "2026-12-04",
+ "last_session": "2026-12-07",
  "candidates": [
   {
    "ticker": "CCL",
@@ -1528,36 +1528,6 @@
  ],
  "short_watch": [],
  "events": [
-  {
-   "ticker": "BRZE",
-   "e_date": "2026-10-20",
-   "gap_pct": 51.56,
-   "vol_mult": 32.66,
-   "close_pos": 0.89,
-   "hold_pct": 51.7,
-   "e_open": 45.53,
-   "e_high": 45.61,
-   "e_low": 45.26,
-   "e_close": 45.57,
-   "atr14": 2.4506,
-   "range_pct": 0.77,
-   "x1": true
-  },
-  {
-   "ticker": "SPOT",
-   "e_date": "2026-10-22",
-   "gap_pct": 6.84,
-   "vol_mult": 3.23,
-   "close_pos": 0.84,
-   "hold_pct": 11.1,
-   "e_open": 561.29,
-   "e_high": 588.88,
-   "e_low": 555.32,
-   "e_close": 583.66,
-   "atr14": 21.2761,
-   "range_pct": 5.75,
-   "b_state": "broken"
-  },
   {
    "ticker": "RHI",
    "e_date": "2026-10-23",
