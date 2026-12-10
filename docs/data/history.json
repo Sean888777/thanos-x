@@ -1,5 +1,5 @@
 {
- "last_session": "2026-12-08",
+ "last_session": "2026-12-09",
  "candidates": [
   {
    "ticker": "CCL",
@@ -1545,6 +1545,84 @@
    "t1_ref": 52.8791,
    "stop_dist_pct": 18.44,
    "excluded": "X3 停損距離超過 12%"
+  },
+  {
+   "ticker": "AVAV",
+   "e_date": "2026-12-09",
+   "gap_pct": 18.23,
+   "vol_mult": 7.03,
+   "close_pos": 0.89,
+   "hold_pct": 33.84,
+   "e_open": 123.72,
+   "e_high": 142.3,
+   "e_low": 121.05,
+   "e_close": 140.05,
+   "atr14": 9.1479,
+   "range_pct": 15.17,
+   "template": "A",
+   "signal_date": "2026-12-09",
+   "side": "long",
+   "limit": 149.1979,
+   "stop_ref": 121.05,
+   "risk_ref": 28.1479,
+   "t1_ref": 205.4937,
+   "stop_dist_pct": 18.87,
+   "excluded": "X3 停損距離超過 12%",
+   "implied_move_pct": 15.23,
+   "surprise_ratio": 1.2
+  },
+  {
+   "ticker": "DNTH",
+   "e_date": "2026-12-09",
+   "gap_pct": 16.87,
+   "vol_mult": 4.13,
+   "close_pos": 0.87,
+   "hold_pct": 20.96,
+   "e_open": 94.77,
+   "e_high": 99.63,
+   "e_low": 88.12,
+   "e_close": 98.09,
+   "atr14": 6.9179,
+   "range_pct": 11.73,
+   "template": "A",
+   "signal_date": "2026-12-09",
+   "side": "long",
+   "limit": 105.0079,
+   "stop_ref": 88.12,
+   "risk_ref": 16.8879,
+   "t1_ref": 138.7837,
+   "stop_dist_pct": 16.08,
+   "excluded": "X3 停損距離超過 12%"
+  },
+  {
+   "ticker": "IONQ",
+   "e_date": "2026-12-03",
+   "gap_pct": 7.31,
+   "vol_mult": 3.33,
+   "e_high": 35.165,
+   "e_low": 30.41,
+   "e_close": 34.64,
+   "template": "B",
+   "signal_date": "2026-12-09",
+   "side": "long",
+   "days_after_event": 4,
+   "s_close": 32.17,
+   "atr14": 3.1094,
+   "limit": 33.7247,
+   "stop_ref": 30.41,
+   "risk_ref": 3.3147,
+   "t1_ref": 40.3541,
+   "stop_dist_pct": 9.83,
+   "sector": "Technology",
+   "next_earnings": "2027-02-24",
+   "flags": [
+    "請手動確認：非現金併購標的",
+    "大盤在 50 日均線下，0.5R"
+   ],
+   "size_factor": 0.5,
+   "blocked": false,
+   "selected": true,
+   "rank": 1
   }
  ],
  "short_watch": [],
@@ -1917,7 +1995,8 @@
    "e_low": 30.41,
    "e_close": 34.64,
    "atr14": 2.8474,
-   "range_pct": 13.73
+   "range_pct": 13.73,
+   "b_state": "triggered"
   },
   {
    "ticker": "NTSK",
@@ -1933,6 +2012,34 @@
    "atr14": 2.6506,
    "range_pct": 15.5,
    "b_state": "triggered"
+  },
+  {
+   "ticker": "AVAV",
+   "e_date": "2026-12-09",
+   "gap_pct": 18.23,
+   "vol_mult": 7.03,
+   "close_pos": 0.89,
+   "hold_pct": 33.84,
+   "e_open": 123.72,
+   "e_high": 142.3,
+   "e_low": 121.05,
+   "e_close": 140.05,
+   "atr14": 9.1479,
+   "range_pct": 15.17
+  },
+  {
+   "ticker": "DNTH",
+   "e_date": "2026-12-09",
+   "gap_pct": 16.87,
+   "vol_mult": 4.13,
+   "close_pos": 0.87,
+   "hold_pct": 20.96,
+   "e_open": 94.77,
+   "e_high": 99.63,
+   "e_low": 88.12,
+   "e_close": 98.09,
+   "atr14": 6.9179,
+   "range_pct": 11.73
   }
  ]
 }
