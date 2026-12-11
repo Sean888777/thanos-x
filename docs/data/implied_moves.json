@@ -8470,5 +8470,21 @@
   "expiry": "2026-12-18",
   "spot": 32.14,
   "implied_move_pct": 10.42
+ },
+ "ORCL|2026-12-14": {
+  "ticker": "ORCL",
+  "earnings_date": "2026-12-14",
+  "captured": "2026-12-10",
+  "expiry": "2026-12-18",
+  "spot": 96.76,
+  "implied_move_pct": 16.09
+ },
+ "ABVX|2026-12-14": {
+  "ticker": "ABVX",
+  "earnings_date": "2026-12-14",
+  "captured": "2026-12-10",
+  "expiry": "2026-12-18",
+  "spot": 71.92,
+  "implied_move_pct": 10.07
  }
 }

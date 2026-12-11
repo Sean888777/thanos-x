@@ -1,5 +1,5 @@
 {
- "last_session": "2026-12-09",
+ "last_session": "2026-12-10",
  "candidates": [
   {
    "ticker": "CCL",
@@ -1625,7 +1625,38 @@
    "rank": 1
   }
  ],
- "short_watch": [],
+ "short_watch": [
+  {
+   "ticker": "BIRK",
+   "e_date": "2026-12-10",
+   "gap_pct": -15.17,
+   "vol_mult": 11.94,
+   "close_pos": 0.06,
+   "hold_pct": -23.05,
+   "e_open": 27.57,
+   "e_high": 27.75,
+   "e_low": 24.833,
+   "e_close": 25.01,
+   "atr14": 1.8773,
+   "range_pct": 11.66,
+   "side": "short_watch"
+  },
+  {
+   "ticker": "SYM",
+   "e_date": "2026-12-10",
+   "gap_pct": -6.57,
+   "vol_mult": 3.16,
+   "close_pos": 0.11,
+   "hold_pct": -10.17,
+   "e_open": 33.25,
+   "e_high": 33.75,
+   "e_low": 31.745,
+   "e_close": 31.97,
+   "atr14": 2.8711,
+   "range_pct": 6.27,
+   "side": "short_watch"
+  }
+ ],
  "events": [
   {
    "ticker": "RRC",

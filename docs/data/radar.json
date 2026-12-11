@@ -1,8 +1,8 @@
 {
  "version": "radar-0.3.3",
  "status": "ok",
- "generated_at": "2026-12-10T10:16:05+00:00",
- "session": "2026-12-09",
+ "generated_at": "2026-12-11T11:29:13+00:00",
+ "session": "2026-12-10",
  "universe_size": 1371,
  "coverage": {
   "requested": 1373,
@@ -43,66 +43,55 @@
   "pool_days": 75
  },
  "regime": {
-  "spy_close": 724.75,
-  "spy_ma50": 751.28,
+  "spy_close": 703.5,
+  "spy_ma50": 750.09,
   "spy_above_ma50": false,
-  "vix": 21.54,
-  "vix_level": "normal"
+  "vix": 25.72,
+  "vix_level": "half"
  },
  "today": {
-  "candidates": [
-   {
-    "ticker": "IONQ",
-    "e_date": "2026-12-03",
-    "gap_pct": 7.31,
-    "vol_mult": 3.33,
-    "e_high": 35.165,
-    "e_low": 30.41,
-    "e_close": 34.64,
-    "template": "B",
-    "signal_date": "2026-12-09",
-    "side": "long",
-    "days_after_event": 4,
-    "s_close": 32.17,
-    "atr14": 3.1094,
-    "limit": 33.7247,
-    "stop_ref": 30.41,
-    "risk_ref": 3.3147,
-    "t1_ref": 40.3541,
-    "stop_dist_pct": 9.83,
-    "sector": "Technology",
-    "next_earnings": "2027-02-24",
-    "flags": [
-     "請手動確認：非現金併購標的",
-     "大盤在 50 日均線下，0.5R"
-    ],
-    "size_factor": 0.5,
-    "blocked": false,
-    "selected": true,
-    "rank": 1
-   }
-  ],
+  "candidates": [],
   "not_selected_count": 0,
-  "excluded": [
+  "excluded": [],
+  "short_watch": [
    {
-    "ticker": "AVAV",
-    "template": "A",
-    "reason": "X3 停損距離超過 12%"
+    "ticker": "BIRK",
+    "e_date": "2026-12-10",
+    "gap_pct": -15.17,
+    "vol_mult": 11.94,
+    "close_pos": 0.06,
+    "hold_pct": -23.05,
+    "e_open": 27.57,
+    "e_high": 27.75,
+    "e_low": 24.833,
+    "e_close": 25.01,
+    "atr14": 1.8773,
+    "range_pct": 11.66,
+    "side": "short_watch"
    },
    {
-    "ticker": "DNTH",
-    "template": "A",
-    "reason": "X3 停損距離超過 12%"
+    "ticker": "SYM",
+    "e_date": "2026-12-10",
+    "gap_pct": -6.57,
+    "vol_mult": 3.16,
+    "close_pos": 0.11,
+    "hold_pct": -10.17,
+    "e_open": 33.25,
+    "e_high": 33.75,
+    "e_low": 31.745,
+    "e_close": 31.97,
+    "atr14": 2.8711,
+    "range_pct": 6.27,
+    "side": "short_watch"
    }
-  ],
-  "short_watch": []
+  ]
  },
  "pool": {
   "CCL": {
-   "last_date": "2026-12-09",
-   "last_close": 29.8,
-   "ma10": 28.952,
-   "atr14": 1.0479,
+   "last_date": "2026-12-10",
+   "last_close": 29.11,
+   "ma10": 29.063,
+   "atr14": 1.0021,
    "next_earnings": "2026-12-18",
    "template": "B",
    "e_date": "2026-09-29",
@@ -111,10 +100,10 @@
    "limit": 27.0661
   },
   "SNPS": {
-   "last_date": "2026-12-09",
-   "last_close": 457.33,
-   "ma10": 422.526,
-   "atr14": 22.4279,
+   "last_date": "2026-12-10",
+   "last_close": 442.37,
+   "ma10": 426.254,
+   "atr14": 22.2586,
    "next_earnings": "2026-12-09",
    "template": "A",
    "e_date": "2026-10-01",
@@ -123,10 +112,10 @@
    "limit": 509.4579
   },
   "HAE": {
-   "last_date": "2026-12-09",
-   "last_close": 125.73,
-   "ma10": 123.933,
-   "atr14": 3.6186,
+   "last_date": "2026-12-10",
+   "last_close": 124.96,
+   "ma10": 124.385,
+   "atr14": 3.3407,
    "next_earnings": "2026-11-05",
    "template": "A",
    "e_date": "2026-10-08",
@@ -135,10 +124,10 @@
    "limit": 123.0493
   },
   "SPOT": {
-   "last_date": "2026-12-09",
-   "last_close": 648.36,
-   "ma10": 631.413,
-   "atr14": 19.0335,
+   "last_date": "2026-12-10",
+   "last_close": 635.77,
+   "ma10": 633.344,
+   "atr14": 18.611,
    "next_earnings": "2027-02-09",
    "template": "A",
    "e_date": "2026-10-22",
@@ -147,10 +136,10 @@
    "limit": 604.9361
   },
   "VRT": {
-   "last_date": "2026-12-09",
-   "last_close": 185.03,
-   "ma10": 188.117,
-   "atr14": 15.3796,
+   "last_date": "2026-12-10",
+   "last_close": 170.46,
+   "ma10": 187.826,
+   "atr14": 15.1899,
    "next_earnings": null,
    "template": "A",
    "e_date": "2026-10-28",
@@ -159,10 +148,10 @@
    "limit": 256.34
   },
   "CROX": {
-   "last_date": "2026-12-09",
-   "last_close": 156.56,
-   "ma10": 160.492,
-   "atr14": 5.3957,
+   "last_date": "2026-12-10",
+   "last_close": 153.67,
+   "ma10": 159.866,
+   "atr14": 5.4543,
    "next_earnings": null,
    "template": "A",
    "e_date": "2026-10-29",
@@ -171,10 +160,10 @@
    "limit": 156.4071
   },
   "FCN": {
-   "last_date": "2026-12-09",
-   "last_close": 214.24,
-   "ma10": 211.247,
-   "atr14": 5.7464,
+   "last_date": "2026-12-10",
+   "last_close": 211.93,
+   "ma10": 211.211,
+   "atr14": 5.635,
    "next_earnings": null,
    "template": "A",
    "e_date": "2026-10-29",
@@ -183,10 +172,10 @@
    "limit": 187.3014
   },
   "INSM": {
-   "last_date": "2026-12-09",
-   "last_close": 170.26,
-   "ma10": 170.533,
-   "atr14": 5.3407,
+   "last_date": "2026-12-10",
+   "last_close": 170.4,
+   "ma10": 170.542,
+   "atr14": 3.1579,
    "next_earnings": "2027-02-18",
    "template": "B",
    "e_date": "2026-10-29",
@@ -195,10 +184,10 @@
    "limit": 116.9757
   },
   "RHI": {
-   "last_date": "2026-12-09",
-   "last_close": 36.42,
-   "ma10": 37.289,
-   "atr14": 1.7829,
+   "last_date": "2026-12-10",
+   "last_close": 34.88,
+   "ma10": 36.837,
+   "atr14": 1.6464,
    "next_earnings": "2027-01-28",
    "template": "B",
    "e_date": "2026-10-23",
@@ -207,10 +196,10 @@
    "limit": 44.9475
   },
   "IDXX": {
-   "last_date": "2026-12-09",
-   "last_close": 719.47,
-   "ma10": 716.193,
-   "atr14": 17.8614,
+   "last_date": "2026-12-10",
+   "last_close": 707.59,
+   "ma10": 716.006,
+   "atr14": 18.2279,
    "next_earnings": null,
    "template": "A",
    "e_date": "2026-11-02",
@@ -219,10 +208,10 @@
    "limit": 694.9436
   },
   "DD": {
-   "last_date": "2026-12-09",
-   "last_close": 159.39,
-   "ma10": 157.356,
-   "atr14": 4.3164,
+   "last_date": "2026-12-10",
+   "last_close": 152.06,
+   "ma10": 157.2,
+   "atr14": 4.5529,
    "next_earnings": "2027-02-09",
    "template": "B",
    "e_date": "2026-11-03",
@@ -231,10 +220,10 @@
    "limit": 157.4307
   },
   "FISV": {
-   "last_date": "2026-12-09",
-   "last_close": 51.58,
-   "ma10": 56.236,
-   "atr14": 2.5893,
+   "last_date": "2026-12-10",
+   "last_close": 48.78,
+   "ma10": 55.136,
+   "atr14": 2.5121,
    "next_earnings": "2027-02-10",
    "template": "B",
    "e_date": "2026-11-03",
@@ -243,10 +232,10 @@
    "limit": 59.7021
   },
   "TBBB": {
-   "last_date": "2026-12-09",
-   "last_close": 66.22,
-   "ma10": 66.689,
-   "atr14": 2.0101,
+   "last_date": "2026-12-10",
+   "last_close": 65.88,
+   "ma10": 66.719,
+   "atr14": 1.9344,
    "next_earnings": "2027-03-10",
    "template": "A",
    "e_date": "2026-11-03",
@@ -255,10 +244,10 @@
    "limit": 64.8511
   },
   "TREX": {
-   "last_date": "2026-12-09",
-   "last_close": 53.45,
-   "ma10": 53.833,
-   "atr14": 1.9671,
+   "last_date": "2026-12-10",
+   "last_close": 51.45,
+   "ma10": 53.57,
+   "atr14": 2.01,
    "next_earnings": "2027-02-24",
    "template": "A",
    "e_date": "2026-11-04",
@@ -267,10 +256,10 @@
    "limit": 59.3729
   },
   "XYZ": {
-   "last_date": "2026-12-09",
-   "last_close": 77.52,
-   "ma10": 77.843,
-   "atr14": 3.8875,
+   "last_date": "2026-12-10",
+   "last_close": 73.7,
+   "ma10": 77.603,
+   "atr14": 3.7691,
    "next_earnings": "2027-03-01",
    "template": "B",
    "e_date": "2026-11-04",
@@ -279,10 +268,10 @@
    "limit": 90.3128
   },
   "NCLH": {
-   "last_date": "2026-12-09",
-   "last_close": 19.07,
-   "ma10": 18.293,
-   "atr14": 0.8679,
+   "last_date": "2026-12-10",
+   "last_close": 18.74,
+   "ma10": 18.467,
+   "atr14": 0.8329,
    "next_earnings": "2027-03-01",
    "template": "B",
    "e_date": "2026-10-29",
@@ -291,10 +280,10 @@
    "limit": 19.0379
   },
   "REGN": {
-   "last_date": "2026-12-09",
-   "last_close": 1052.01,
-   "ma10": 1008.798,
-   "atr14": 27.5307,
+   "last_date": "2026-12-10",
+   "last_close": 1035.6,
+   "ma10": 1014.171,
+   "atr14": 26.9879,
    "next_earnings": "2027-01-28",
    "template": "B",
    "e_date": "2026-10-30",
@@ -303,10 +292,10 @@
    "limit": 937.0682
   },
   "GPK": {
-   "last_date": "2026-12-09",
-   "last_close": 11.18,
-   "ma10": 11.481,
-   "atr14": 0.4443,
+   "last_date": "2026-12-10",
+   "last_close": 10.57,
+   "ma10": 11.386,
+   "atr14": 0.46,
    "next_earnings": "2027-02-09",
    "template": "B",
    "e_date": "2026-11-03",
@@ -315,10 +304,10 @@
    "limit": 11.2825
   },
   "SNY": {
-   "last_date": "2026-12-09",
-   "last_close": 53.97,
-   "ma10": 53.979,
-   "atr14": 1.4307,
+   "last_date": "2026-12-10",
+   "last_close": 52.22,
+   "ma10": 53.762,
+   "atr14": 1.4014,
    "next_earnings": "2027-01-28",
    "template": "A",
    "e_date": "2026-11-24",
@@ -327,10 +316,10 @@
    "limit": 53.2121
   },
   "IONQ": {
-   "last_date": "2026-12-09",
-   "last_close": 32.17,
-   "ma10": 29.151,
-   "atr14": 3.1094,
+   "last_date": "2026-12-10",
+   "last_close": 30.02,
+   "ma10": 29.799,
+   "atr14": 3.0673,
    "next_earnings": "2027-02-24",
    "template": "B",
    "e_date": "2026-12-03",
@@ -344,30 +333,30 @@
    "index": "SPY",
    "range": [
     "2026-09-30",
-    "2026-12-09"
+    "2026-12-10"
    ],
-   "sessions": 50,
+   "sessions": 51,
    "assumed_cash_rate_pct": 4.0,
-   "avg_exposure_pct": 18.8,
+   "avg_exposure_pct": 18.4,
    "max_exposure_pct": 40.2,
-   "system_pct": 2.03,
-   "system_trading_only_pct": 1.37,
-   "matched_benchmark_pct": -0.76,
-   "spy_buy_hold_pct": -5.16,
-   "cash_only_pct": 0.8,
+   "system_pct": 1.92,
+   "system_trading_only_pct": 1.25,
+   "matched_benchmark_pct": -0.74,
+   "spy_buy_hold_pct": -7.94,
+   "cash_only_pct": 0.81,
    "max_drawdown_pct": {
     "system": -1.31,
     "matched": -3.0,
     "spy": -11.46
    },
-   "excess_vs_matched_pct": 2.79,
+   "excess_vs_matched_pct": 2.66,
    "beats_matched": true
   },
   "benchmark_iwm": null,
   "system": {
    "stats": {
     "closed": 19,
-    "open": 0,
+    "open": 1,
     "no_fill": 1,
     "skipped_capacity": 4,
     "win_rate": 0.368,
@@ -377,7 +366,7 @@
     "avg_loss": -0.435,
     "avg_hold_days": 12.2
    },
-   "filled_trades": 19,
+   "filled_trades": 20,
    "peak": {
     "positions": 12,
     "open_risk_r": 7.5,
@@ -386,7 +375,31 @@
    "skip_reasons": {
     "同標的已持有": 4
    },
-   "open": [],
+   "open": [
+    {
+     "entry_date": "2026-12-10",
+     "entry": 31.255,
+     "stop": 30.0048,
+     "t1": 33.7554,
+     "unit": 2.8049,
+     "cost_side": 0.003,
+     "fills": [],
+     "t1_date": null,
+     "realized_r": 0.0,
+     "status": "open",
+     "remaining": 1.0,
+     "last_close": 30.02,
+     "stop_now": 30.0048,
+     "unrealized_r": -0.44,
+     "held_days": 1,
+     "next_action": null,
+     "ticker": "IONQ",
+     "template": "B",
+     "e_date": "2026-12-03",
+     "signal_date": "2026-12-09",
+     "size": 0.5
+    }
+   ],
    "recent_closed": [
     {
      "entry_date": "2026-09-30",
@@ -943,7 +956,7 @@
    },
    "template_B": {
     "closed": 9,
-    "open": 0,
+    "open": 1,
     "no_fill": 0,
     "skipped_capacity": 0,
     "win_rate": 0.222,
@@ -955,7 +968,7 @@
    },
    "selected": {
     "closed": 23,
-    "open": 0,
+    "open": 1,
     "no_fill": 1,
     "skipped_capacity": 0,
     "win_rate": 0.348,
@@ -989,7 +1002,7 @@
    "baseline_same_set": {
     "note": "入選者照現行規則（與下一列比較用）",
     "closed": 23,
-    "open": 0,
+    "open": 1,
     "no_fill": 1,
     "skipped_capacity": 0,
     "win_rate": 0.348,
@@ -1002,7 +1015,7 @@
    "no_stall": {
     "note": "同一批入選者，若不執行 E4 停滯出場",
     "closed": 23,
-    "open": 0,
+    "open": 1,
     "no_fill": 1,
     "skipped_capacity": 0,
     "win_rate": 0.522,
@@ -1015,7 +1028,7 @@
    "x3_excluded": {
     "note": "因停損距離 > 12% 被排除者，若照做",
     "closed": 19,
-    "open": 6,
+    "open": 8,
     "no_fill": 0,
     "skipped_capacity": 0,
     "win_rate": 0.263,
@@ -1028,7 +1041,7 @@
    "target_only": {
     "note": "2R 全數停利、取消持有期上限（大爺的提議）",
     "closed": 18,
-    "open": 5,
+    "open": 6,
     "no_fill": 1,
     "skipped_capacity": 0,
     "win_rate": 0.167,
@@ -1040,16 +1053,16 @@
    },
    "losers_time": {
     "note": "持有期滿只砍未達 +1R 者，其餘改 10 日均線移動停利（發財的版本）",
-    "closed": 19,
-    "open": 4,
+    "closed": 21,
+    "open": 3,
     "no_fill": 1,
     "skipped_capacity": 0,
-    "win_rate": 0.211,
-    "avg_r": -0.306,
-    "total_r": -5.82,
-    "avg_win": 1.006,
+    "win_rate": 0.286,
+    "avg_r": 0.039,
+    "total_r": 0.82,
+    "avg_win": 1.778,
     "avg_loss": -0.656,
-    "avg_hold_days": 11.2
+    "avg_hold_days": 12.5
    }
   },
   "surprise_tag": {
