@@ -8486,5 +8486,37 @@
   "expiry": "2026-12-18",
   "spot": 71.92,
   "implied_move_pct": 10.07
+ },
+ "BHP|2026-12-15": {
+  "ticker": "BHP",
+  "earnings_date": "2026-12-15",
+  "captured": "2026-12-11",
+  "expiry": "2026-12-18",
+  "spot": 73.93,
+  "implied_move_pct": 4.29
+ },
+ "HEI|2026-12-15": {
+  "ticker": "HEI",
+  "earnings_date": "2026-12-15",
+  "captured": "2026-12-11",
+  "expiry": "2026-12-18",
+  "spot": 363.94,
+  "implied_move_pct": 7.12
+ },
+ "NDSN|2026-12-15": {
+  "ticker": "NDSN",
+  "earnings_date": "2026-12-15",
+  "captured": "2026-12-11",
+  "expiry": "2026-12-18",
+  "spot": 325.99,
+  "implied_move_pct": 5.91
+ },
+ "HEI-A|2026-12-15": {
+  "ticker": "HEI-A",
+  "earnings_date": "2026-12-15",
+  "captured": "2026-12-11",
+  "expiry": "2026-12-18",
+  "spot": 264.76,
+  "implied_move_pct": 12.52
  }
 }
