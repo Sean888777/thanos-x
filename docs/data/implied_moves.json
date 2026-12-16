@@ -8518,5 +8518,29 @@
   "expiry": "2026-12-18",
   "spot": 264.76,
   "implied_move_pct": 12.52
+ },
+ "LEN|2026-12-16": {
+  "ticker": "LEN",
+  "earnings_date": "2026-12-16",
+  "captured": "2026-12-14",
+  "expiry": "2026-12-18",
+  "spot": 72.88,
+  "implied_move_pct": 5.97
+ },
+ "JBL|2026-12-16": {
+  "ticker": "JBL",
+  "earnings_date": "2026-12-16",
+  "captured": "2026-12-14",
+  "expiry": "2026-12-18",
+  "spot": 233.47,
+  "implied_move_pct": 8.92
+ },
+ "TTC|2026-12-16": {
+  "ticker": "TTC",
+  "earnings_date": "2026-12-16",
+  "captured": "2026-12-14",
+  "expiry": "2026-12-18",
+  "spot": 100.17,
+  "implied_move_pct": 6.49
  }
 }
