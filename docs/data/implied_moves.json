@@ -8542,5 +8542,69 @@
   "expiry": "2026-12-18",
   "spot": 100.17,
   "implied_move_pct": 6.49
+ },
+ "MU|2026-12-17": {
+  "ticker": "MU",
+  "earnings_date": "2026-12-17",
+  "captured": "2026-12-15",
+  "expiry": "2026-12-18",
+  "spot": 743.26,
+  "implied_move_pct": 11.03
+ },
+ "ACN|2026-12-17": {
+  "ticker": "ACN",
+  "earnings_date": "2026-12-17",
+  "captured": "2026-12-15",
+  "expiry": "2026-12-18",
+  "spot": 227.78,
+  "implied_move_pct": 9.18
+ },
+ "NKE|2026-12-17": {
+  "ticker": "NKE",
+  "earnings_date": "2026-12-17",
+  "captured": "2026-12-15",
+  "expiry": "2026-12-18",
+  "spot": 33.8,
+  "implied_move_pct": 8.03
+ },
+ "CTAS|2026-12-17": {
+  "ticker": "CTAS",
+  "earnings_date": "2026-12-17",
+  "captured": "2026-12-15",
+  "expiry": "2026-12-18",
+  "spot": 216.53,
+  "implied_move_pct": 3.83
+ },
+ "GIS|2026-12-17": {
+  "ticker": "GIS",
+  "earnings_date": "2026-12-17",
+  "captured": "2026-12-15",
+  "expiry": "2026-12-18",
+  "spot": 30.68,
+  "implied_move_pct": 4.32
+ },
+ "FDS|2026-12-17": {
+  "ticker": "FDS",
+  "earnings_date": "2026-12-17",
+  "captured": "2026-12-15",
+  "expiry": "2026-12-18",
+  "spot": 291.32,
+  "implied_move_pct": 8.5
+ },
+ "BB|2026-12-17": {
+  "ticker": "BB",
+  "earnings_date": "2026-12-17",
+  "captured": "2026-12-15",
+  "expiry": "2026-12-18",
+  "spot": 11.16,
+  "implied_move_pct": 12.77
+ },
+ "KMX|2026-12-17": {
+  "ticker": "KMX",
+  "earnings_date": "2026-12-17",
+  "captured": "2026-12-15",
+  "expiry": "2026-12-18",
+  "spot": 48.05,
+  "implied_move_pct": 10.72
  }
 }

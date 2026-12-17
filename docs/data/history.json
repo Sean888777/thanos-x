@@ -1,5 +1,5 @@
 {
- "last_session": "2026-12-14",
+ "last_session": "2026-12-15",
  "candidates": [
   {
    "ticker": "CCL",
@@ -1623,6 +1623,38 @@
    "blocked": false,
    "selected": true,
    "rank": 1
+  },
+  {
+   "ticker": "RLAY",
+   "e_date": "2026-12-15",
+   "gap_pct": 9.81,
+   "vol_mult": 4.26,
+   "close_pos": 0.82,
+   "hold_pct": 16.5,
+   "e_open": 21.5,
+   "e_high": 23.12,
+   "e_low": 21.385,
+   "e_close": 22.81,
+   "atr14": 1.1881,
+   "range_pct": 7.61,
+   "template": "A",
+   "signal_date": "2026-12-15",
+   "side": "long",
+   "limit": 23.9981,
+   "stop_ref": 21.385,
+   "risk_ref": 2.6131,
+   "t1_ref": 29.2243,
+   "stop_dist_pct": 10.89,
+   "sector": "Healthcare",
+   "next_earnings": "2027-02-25",
+   "flags": [
+    "請手動確認：非現金併購標的",
+    "大盤在 50 日均線下，0.5R"
+   ],
+   "size_factor": 0.5,
+   "blocked": false,
+   "selected": true,
+   "rank": 1
   }
  ],
  "short_watch": [],
@@ -1890,6 +1922,20 @@
    "e_close": 98.09,
    "atr14": 6.9179,
    "range_pct": 11.73
+  },
+  {
+   "ticker": "RLAY",
+   "e_date": "2026-12-15",
+   "gap_pct": 9.81,
+   "vol_mult": 4.26,
+   "close_pos": 0.82,
+   "hold_pct": 16.5,
+   "e_open": 21.5,
+   "e_high": 23.12,
+   "e_low": 21.385,
+   "e_close": 22.81,
+   "atr14": 1.1881,
+   "range_pct": 7.61
   }
  ]
 }
