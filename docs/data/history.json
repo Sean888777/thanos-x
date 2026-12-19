@@ -1,5 +1,5 @@
 {
- "last_session": "2026-12-16",
+ "last_session": "2026-12-17",
  "candidates": [
   {
    "ticker": "CCL",
@@ -1756,6 +1756,73 @@
    "t1_ref": 639.3186,
    "stop_dist_pct": 21.07,
    "excluded": "X3 停損距離超過 12%"
+  },
+  {
+   "ticker": "KMX",
+   "e_date": "2026-12-17",
+   "gap_pct": 7.24,
+   "vol_mult": 3.22,
+   "close_pos": 0.72,
+   "hold_pct": 13.9,
+   "e_open": 53.0,
+   "e_high": 58.3,
+   "e_low": 51.11,
+   "e_close": 56.29,
+   "atr14": 2.3986,
+   "range_pct": 12.77,
+   "template": "A",
+   "signal_date": "2026-12-17",
+   "side": "long",
+   "limit": 58.6886,
+   "stop_ref": 51.11,
+   "risk_ref": 7.5786,
+   "t1_ref": 73.8458,
+   "stop_dist_pct": 12.91,
+   "excluded": "X3 停損距離超過 12%",
+   "implied_move_pct": 10.72,
+   "surprise_ratio": 0.68
+  },
+  {
+   "ticker": "AVAV",
+   "e_date": "2026-12-09",
+   "gap_pct": 18.23,
+   "vol_mult": 7.03,
+   "e_high": 142.3,
+   "e_low": 121.05,
+   "e_close": 140.05,
+   "template": "B",
+   "signal_date": "2026-12-17",
+   "side": "long",
+   "days_after_event": 6,
+   "s_close": 133.92,
+   "atr14": 9.5657,
+   "limit": 138.7029,
+   "stop_ref": 121.05,
+   "risk_ref": 17.6529,
+   "t1_ref": 174.0086,
+   "stop_dist_pct": 12.73,
+   "excluded": "X3 停損距離超過 12%"
+  },
+  {
+   "ticker": "DNTH",
+   "e_date": "2026-12-09",
+   "gap_pct": 16.87,
+   "vol_mult": 4.13,
+   "e_high": 99.63,
+   "e_low": 88.12,
+   "e_close": 98.09,
+   "template": "B",
+   "signal_date": "2026-12-17",
+   "side": "long",
+   "days_after_event": 6,
+   "s_close": 105.11,
+   "atr14": 7.4043,
+   "limit": 108.8121,
+   "stop_ref": 88.12,
+   "risk_ref": 20.6921,
+   "t1_ref": 150.1964,
+   "stop_dist_pct": 19.02,
+   "excluded": "X3 停損距離超過 12%"
   }
  ],
  "short_watch": [],
@@ -2009,7 +2076,8 @@
    "e_low": 121.05,
    "e_close": 140.05,
    "atr14": 9.1479,
-   "range_pct": 15.17
+   "range_pct": 15.17,
+   "b_state": "triggered"
   },
   {
    "ticker": "DNTH",
@@ -2023,7 +2091,8 @@
    "e_low": 88.12,
    "e_close": 98.09,
    "atr14": 6.9179,
-   "range_pct": 11.73
+   "range_pct": 11.73,
+   "b_state": "triggered"
   },
   {
    "ticker": "RLAY",
@@ -2080,6 +2149,20 @@
    "e_close": 287.42,
    "atr14": 12.9229,
    "range_pct": 9.32
+  },
+  {
+   "ticker": "KMX",
+   "e_date": "2026-12-17",
+   "gap_pct": 7.24,
+   "vol_mult": 3.22,
+   "close_pos": 0.72,
+   "hold_pct": 13.9,
+   "e_open": 53.0,
+   "e_high": 58.3,
+   "e_low": 51.11,
+   "e_close": 56.29,
+   "atr14": 2.3986,
+   "range_pct": 12.77
   }
  ]
 }
