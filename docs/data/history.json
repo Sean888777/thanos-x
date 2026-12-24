@@ -1,5 +1,5 @@
 {
- "last_session": "2026-12-21",
+ "last_session": "2026-12-22",
  "candidates": [
   {
    "ticker": "CCL",
@@ -1855,23 +1855,7 @@
    "rank": 1
   }
  ],
- "short_watch": [
-  {
-   "ticker": "VKTX",
-   "e_date": "2026-12-21",
-   "gap_pct": -16.19,
-   "vol_mult": 3.71,
-   "close_pos": 0.04,
-   "hold_pct": -27.72,
-   "e_open": 32.5,
-   "e_high": 32.57,
-   "e_low": 27.82,
-   "e_close": 28.03,
-   "atr14": 3.2924,
-   "range_pct": 16.95,
-   "side": "short_watch"
-  }
- ],
+ "short_watch": [],
  "events": [
   {
    "ticker": "TTD",
