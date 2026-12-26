@@ -1,5 +1,5 @@
 {
- "last_session": "2026-12-23",
+ "last_session": "2026-12-24",
  "candidates": [
   {
    "ticker": "CCL",
@@ -1853,6 +1853,56 @@
    "blocked": false,
    "selected": true,
    "rank": 1
+  },
+  {
+   "ticker": "BIIB",
+   "e_date": "2026-12-03",
+   "gap_pct": 5.52,
+   "vol_mult": 5.29,
+   "e_high": 309.0,
+   "e_low": 271.0,
+   "e_close": 308.25,
+   "template": "B",
+   "signal_date": "2026-12-24",
+   "side": "long",
+   "days_after_event": 15,
+   "s_close": 304.43,
+   "atr14": 8.005,
+   "limit": 308.4325,
+   "stop_ref": 271.0,
+   "risk_ref": 37.4325,
+   "t1_ref": 383.2975,
+   "stop_dist_pct": 12.14,
+   "excluded": "X3 停損距離超過 12%"
+  },
+  {
+   "ticker": "ALKS",
+   "e_date": "2026-12-16",
+   "gap_pct": 14.72,
+   "vol_mult": 6.57,
+   "e_high": 69.02,
+   "e_low": 60.48,
+   "e_close": 67.91,
+   "template": "B",
+   "signal_date": "2026-12-24",
+   "side": "long",
+   "days_after_event": 6,
+   "s_close": 66.95,
+   "atr14": 3.0479,
+   "limit": 68.4739,
+   "stop_ref": 60.48,
+   "risk_ref": 7.9939,
+   "t1_ref": 84.4618,
+   "stop_dist_pct": 11.67,
+   "sector": "Healthcare",
+   "next_earnings": "2027-02-24",
+   "flags": [
+    "請手動確認：非現金併購標的"
+   ],
+   "size_factor": 1.0,
+   "blocked": false,
+   "selected": true,
+   "rank": 1
   }
  ],
  "short_watch": [],
@@ -1928,7 +1978,8 @@
    "e_low": 271.0,
    "e_close": 308.25,
    "atr14": 10.925,
-   "range_pct": 12.33
+   "range_pct": 12.33,
+   "b_state": "triggered"
   },
   {
    "ticker": "FFIV",
@@ -2031,7 +2082,8 @@
    "e_low": 60.48,
    "e_close": 67.91,
    "atr14": 2.9529,
-   "range_pct": 12.58
+   "range_pct": 12.58,
+   "b_state": "triggered"
   },
   {
    "ticker": "FRVO",
